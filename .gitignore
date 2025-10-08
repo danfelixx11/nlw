@@ -1,0 +1,5 @@
+# Arquivo de ambiente
+.env
+
+# Pasta de configuração do editor
+.vscode/mcp.json
